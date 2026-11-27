@@ -30,7 +30,7 @@ stageFolder('screenshots');
 
 // The caps are the scorer's own: at most 4 screenshots of 256 KiB each,
 // app/ at most 993 files and 16 MiB, and the dossier text capped so the
-// judge view stays readable. buildDossier refuses anything over the caps.
+// scorer view stays readable. buildDossier refuses anything over the caps.
 const dossier = buildDossier(outputDir, {
   text_max_bytes: 163840,
   screenshots: { max: 4, max_bytes: 262144 },

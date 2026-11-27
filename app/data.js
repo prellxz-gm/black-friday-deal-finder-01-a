@@ -2,7 +2,7 @@
 // (after the Black Friday opening). price = sale price, was = usual price,
 // url = the store's own search page for the product, checked = UTC check time,
 // source = where the price was read, verdict + evidence = the honest "is it
-// really a deal" call, judged against the typical Black Friday markdown of
+// really a deal" call, measured against the typical Black Friday markdown of
 // 38-45% (so a cut under 30% is modest, 45% or more beats the typical sale).
 
 export const CHECKED = '27 Nov 2026, 12:00 UTC';

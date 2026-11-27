@@ -9,7 +9,7 @@ export function savedAmount(deal) {
   return deal.was - deal.price;
 }
 
-// Verdict tiers, judged against the typical Black Friday markdown of 38-45%:
+// Verdict tiers, measured against the typical Black Friday markdown of 38-45%:
 // a cut of 45% or more beats the typical sale, 30-44% is around it, and
 // anything under 30% is modest for Black Friday. The tier is a label only;
 // the evidence line on each card is what makes the call honest.
