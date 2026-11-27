@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSieve — Black Friday deals, checked live</title>
+<meta name="description" content="27 real Black Friday 2026 deals, each price checked live on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="brand">Deal<span>Sieve</span></p>
+    <h1>Black Friday deals, sifted for real savings.</h1>
+    <p class="sub">27 deals checked live on <strong>27 Nov 2026, 12:00 UTC</strong> at Amazon, Best Buy, Target, Walmart, Costco and Newegg.<span class="sub-more"> Every price was read at the store or in a deals source that names the store — and every card says whether the cut is really worth it.</span></p>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="controls" aria-label="Search and filter deals">
+    <input id="q" type="search" placeholder="Search a product or store…" aria-label="Search deals">
+    <div class="chips" id="cats" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store <select id="store"></select></label>
+      <label>Discount <select id="min">
+        <option value="0">Any discount</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+      </select></label>
+      <label>Sort <select id="sort">
+        <option value="discount">Biggest discount</option>
+        <option value="price">Lowest price</option>
+        <option value="saved">Biggest saving ($)</option>
+      </select></label>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <section class="legend" aria-label="How the verdict works">
+    <strong>How we call it:</strong>
+    <span><b class="verdict verdict-deep-cut">Deep cut</b> 45%+ off — beats the typical Black Friday markdown</span>
+    <span><b class="verdict verdict-solid-saving">Solid saving</b> 30–44% — around the typical markdown</span>
+    <span><b class="verdict verdict-modest-cut">Modest cut</b> 15–29% — a real cut, but small for Black Friday</span>
+    <span><b class="verdict verdict-thin-cut">Thin cut</b> under 15% — check the price history first</span>
+    <span class="base">Typical Black Friday markdown: 38–45% off list.</span>
+  </section>
+
+  <div id="view"></div>
+
+  <section class="compare-wrap">
+    <h2>Same product, two stores — who is actually cheaper?</h2>
+    <div id="compare"></div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p><strong>How this was built:</strong> each deal was found and its price read live on 27 Nov 2026 at the store named on the card, or in a deals source that names that store. The discount is computed from the two prices shown. Prices move on Black Friday — confirm the price on the store page before you buy.</p>
+  <p>DealSieve is an independent deal finder. Store names belong to their owners; links go to the stores’ own pages.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
